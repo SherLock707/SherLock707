@@ -1,25 +1,19 @@
-## 🕵️ SherLock707
+## SherLock707
 
-### ⚡ About Me
-Engineer who enjoys tackling complex problems and breaking them down into simple, workable solutions.  
-When I’m not coding, I’m usually deep into puzzle-platformers or exploring metroidvanias.  
+I enjoy solving complex problems, building practical systems,
+and understanding how things work under the hood.
 
-### 🔬 Current Focus
-- Computer vision  
-- Generative models  
-- Agent systems & local-first AI deployment  
+### Current Interests
+- Computer Vision
+- Generative Models
+- Agentic Systems
+- Local-first AI
 
-### 🛠️ Tech Stack
-- 🤖 **C/C++** — performance, low-level control, when speed matters  
-- ☕ **Java** — large-scale and enterprise-grade systems  
-- 🐍 **Python** — machine learning, prototyping, experiments  
-- 🐚 **Shell** — automation & tooling  
-- 🐧 **Linux** — daily driver, custom setups, ricing way too much  
-- 🎨 **Catppuccin** — my universal color scheme  
+### Tools & Technologies
+Python · C/C++ · Java · Rust · Linux
 
-### 💡 Philosophy
-Problem solving drives everything I do.  
-I prefer simple, open, and practical systems over unnecessary complexity.  
+Beyond code, I enjoy a good story, a challenging game,
+and occasionally spending too much time fine-tuning my Linux setup.
 
 ---
 
